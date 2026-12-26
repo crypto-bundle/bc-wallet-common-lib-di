@@ -1,3 +1,3 @@
 module github.com/crypto-bundle/bc-wallet-common-lib-di
 
-go 1.19.0
+go 1.27.5
